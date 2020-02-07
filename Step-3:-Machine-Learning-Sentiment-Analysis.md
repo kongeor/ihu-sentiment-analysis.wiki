@@ -2,7 +2,7 @@
 ## Εξήγηση βήματος
 Σε αυτό το βήμα θα γίνει εκπαίδευση μοντέλων για να δούμε ποιο είναι το καλύτερο για τα δεδομένα μας. Θα χρησιμοποιήσουμε GloVe word embeddings(100 διαστάσεων) για να αναπαραστήσουμε τα δεδομένα σε vectors με αριθμητική μορφή. Έπειτα αυτά θα περάσουν έως input στα μοντέλα μας για να εκπαιδευτούν.
 ## Dataset
-Τα pre-tagged δεδομένα(δεδομένα που έχουν ήδη το output sentiment που θα θέλουμε να κάνουμε predict) που θα χρησιμοποιηθούν είναι από το dataset [Twitter sentiment analysis](https://www.kaggle.com/c/twitter-sentiment-analysis2/data) και έχει χωρισμένα τα train απο τα test data. Βλέπουμε ότι το train αρχείο έχει 99989 tweets και στην δίπλα στήλη έχει χωρισμένο το sentiment σε 0 για negative και 1 για positive.
+Τα pre-tagged δεδομένα (δεδομένα που έχουν ήδη το output sentiment που θα θέλουμε να κάνουμε predict) που θα χρησιμοποιηθούν είναι από το dataset [Twitter sentiment analysis](https://www.kaggle.com/c/twitter-sentiment-analysis2/data) και έχει χωρισμένα τα train από τα test data. Βλέπουμε ότι το train αρχείο έχει 99989 tweets και στην δίπλα στήλη έχει χωρισμένο το sentiment σε 0 για negative και 1 για positive.
 Χρησιμοποιώντας την βιβλιοθήκη Pandas(Python Data Analysis Library) της python μπορούμε να φορτώσουμε το αρχείο.
 
 `import pandas as pd` Import βιβλιοθήκης <br>
